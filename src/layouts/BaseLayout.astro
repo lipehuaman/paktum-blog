@@ -185,21 +185,26 @@ const LINKEDIN = 'https://www.linkedin.com/company/paktum-software/';
 const navLang = lang === 'en' ? 'en' : lang === 'es' ? 'es' : 'de';
 const nav = NAV[navLang];
 const prefix = lang === 'en' ? '/en' : lang === 'es' ? '/es' : '';
-const homeUrl = SITE + (prefix || '/');
-const featuresUrl = SITE + prefix + '/features';
+// Preview wiring: on a Vercel preview build the site links open the dark landing preview
+// (English only). Production builds keep linking to paktum.ch, so merging needs no change.
+const DARK_PREVIEW = process.env.VERCEL_ENV === 'preview' ? 'https://paktum-landing-git-dark-landing-preview-paktum.vercel.app/dark' : null;
+const sitePage = (path) => DARK_PREVIEW ? DARK_PREVIEW + (path === '/' ? '' : path) : SITE + (path === '/' ? (prefix || '/') : prefix + path);
+const homeUrl = sitePage('/');
+const featuresUrl = sitePage('/features');
+const pricingUrl = sitePage('/pricing');
 const navLinks = [
   { href: featuresUrl, label: nav.nav[0], dropdown: true },
-  { href: SITE + prefix + '/references', label: nav.nav[1] },
-  { href: SITE + prefix + '/pricing', label: nav.nav[2] },
+  { href: sitePage('/references'), label: nav.nav[1] },
+  { href: pricingUrl, label: nav.nav[2] },
   { href: blogIndex, label: nav.nav[3], current: true },
-  { href: SITE + prefix + '/about', label: nav.nav[4] },
+  { href: sitePage('/about'), label: nav.nav[4] },
 ];
 const languages = [
   { key: 'de', name: 'Deutsch', href: deUrl },
   { key: 'en', name: 'English', href: enUrl || '/blog/en' },
   { key: 'es', name: 'Español', href: esUrl || '/blog/es' },
 ];
-const demoUrl = SITE + prefix + '/book-a-demo';
+const demoUrl = DARK_PREVIEW ? DARK_PREVIEW + '#demo' : SITE + prefix + '/book-a-demo';
 ---
 <!doctype html>
 <html lang={lang}>
@@ -401,7 +406,7 @@ const demoUrl = SITE + prefix + '/book-a-demo';
             <h5>Product</h5>
             <ul>
               <li><a href={featuresUrl}>Features</a></li>
-              <li><a href="https://www.paktum.ch/pricing">Pricing</a></li>
+              <li><a href={pricingUrl}>Pricing</a></li>
               <li><a href={blogIndex}>Blog</a></li>
             </ul>
           </div>
