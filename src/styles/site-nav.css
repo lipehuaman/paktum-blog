@@ -92,3 +92,19 @@ body.sn-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .site-nav, .site-nav *, .sn-mobile * { transition: none !important; }
 }
+
+/* Dark preview: Paktum UI v2 tokens, same treatment as the dark landing.
+   The CTA keeps one purple with an edge in a darker tone of it; links and focus use the accent. */
+.site-nav, .sn-mobile { --sn-purple: #9810FA; --sn-purple-dark: #5A0CAD; font-family: 'forma-djr-text', 'Figtree', 'Helvetica Neue', Arial, sans-serif; }
+.site-nav { background: #16101Ef2; border: 1px solid #F4F2EE29; }
+.site-nav.is-scrolled { background: #0A0612f7; }
+.site-nav :focus-visible, .sn-mobile :focus-visible { outline-color: #FFD23F; }
+.sn-links > li > a { color: #B9AFC6; }
+.sn-links > li > a[aria-current="page"] { box-shadow: inset 0 -2px 0 #FFD23F; }
+.sn-panel, .sn-lang-list { background: #16101E; border-color: #F4F2EE29; }
+.sn-num, .sn-mobile-modules a span { color: #C67BFF; }
+.sn-cta { border: 2px solid #141414; box-shadow: 4px 4px 0 var(--sn-purple-dark); font-weight: 800; transition: transform .08s, box-shadow .08s; }
+.sn-cta:hover { background: var(--sn-purple); transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--sn-purple-dark); }
+.sn-cta:active { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--sn-purple-dark); }
+.sn-mobile:not([hidden]) { background: #0A0612; }
+.sn-mobile-links [aria-current] { color: #FFD23F; }
