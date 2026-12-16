@@ -360,7 +360,7 @@ const demoUrl = DARK_PREVIEW ? DARK_PREVIEW + '#demo' : SITE + prefix + '/book-a
       @media (max-width: 980px) { .blog-grid { grid-template-columns: repeat(2, 1fr); } }
       @media (max-width: 960px) { .foot { grid-template-columns: 1fr 1fr; } }
       @media (max-width: 560px) { .foot { grid-template-columns: 1fr; } }
-      @media (max-width: 640px) { .blog-grid { grid-template-columns: 1fr; } .blog-hero { padding: 72px 16px 36px; } .blog-hero h1 { font-size: 9vw; } .article { padding: 56px 16px 0; } .article-foot { padding: 24px 16px; } .article-body { font-size: 17px; } }
+      @media (max-width: 640px) { .blog-grid { grid-template-columns: 1fr; } .blog-hero { padding: 72px 16px 36px; } .blog-hero h1 { font-size: 9vw; line-height: 1; } .blog-hero h1 .stepped { margin-top: .2em; } .article { padding: 56px 16px 0; } .article-foot { padding: 24px 16px; } .article-body { font-size: 17px; } }
       @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .post-card, .btn, .cat-chip, .pager a { transition: none; } .post-card:hover { transform: none; } }
 </style>
   </head>
