@@ -36,7 +36,7 @@
       if (nav.contains(document.activeElement) && document.activeElement.closest('.sn-panel')) document.activeElement.closest('.sn-dropdown').querySelector('a').focus();
     }
     if (event.key === 'Tab' && menu && !menu.hidden) {
-      const items = [...nav.querySelectorAll('a, summary, button'), ...menu.querySelectorAll('a, summary')]
+      const items = [...nav.querySelectorAll('a, summary, button'), ...menu.querySelectorAll('a, summary, button')]
         .filter(item => item.getClientRects().length && !item.closest('[hidden]'));
       const first = items[0], last = items[items.length - 1];
       if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
