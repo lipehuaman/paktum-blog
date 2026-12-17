@@ -2,6 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import BlogPost from '../../storyblok/BlogPost.astro';
 import { useStoryblokApi } from '@storyblok/astro';
+import esData from '../../data/blog-es.json';
+import { blogPosting } from '../../lib/articleSchema.js';
 
 export async function getStaticPaths() {
   const storyblokApi = useStoryblokApi();
@@ -20,8 +22,10 @@ export async function getStaticPaths() {
 const { story } = Astro.props;
 const c = story.content;
 const enUrl = c.available_en ? `/blog/en/${story.slug}` : null;
+const esUrl = (esData.posts || []).some((p) => p.slug === story.slug) ? `/blog/es/${story.slug}` : null;
+const jsonLd = blogPosting({ post: c, path: `/blog/${story.slug}`, lang: 'de', modified: story.published_at });
 ---
-<BaseLayout title={`${c.meta_title || c.title} · Paktum`} description={c.meta_description || c.excerpt || ''} lang="de" deUrl={`/blog/${story.slug}`} enUrl={enUrl}>
+<BaseLayout title={`${c.meta_title || c.title} · Paktum`} description={c.meta_description || c.excerpt || ''} lang="de" deUrl={`/blog/${story.slug}`} enUrl={enUrl} esUrl={esUrl} jsonLd={jsonLd}>
   <BlogPost blok={c} lang="de" />
   <div class="article-foot"><a class="back-link" href="/blog">← Zurück zum Blog</a></div>
 </BaseLayout>

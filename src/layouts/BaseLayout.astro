@@ -6,7 +6,12 @@ const {
   deUrl = '/blog',
   enUrl = '/blog/en',
   esUrl = null,
+  jsonLd = null,
 } = Astro.props;
+// Some meta titles already end in "| Paktum"; don't add the brand twice.
+const pageTitle = title.replace(/(\s*[|·–-]\s*Paktum)\s*·\s*Paktum$/, '$1');
+// Search engines cut descriptions at about 160 characters; cut at a word instead.
+const metaDescription = description.length > 160 ? description.slice(0, 157).replace(/\s+\S*$/, '').replace(/[\s.,;:–-]+$/, '') + '…' : description;
 const SITE = 'https://www.paktum.ch';
 const canonicalPath = lang === 'en' ? enUrl : lang === 'es' ? esUrl : deUrl;
 const blogIndex = lang === 'en' ? '/blog/en' : lang === 'es' ? '/blog/es' : '/blog';
@@ -225,24 +230,25 @@ const LINKEDIN_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden=
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
+    <title>{pageTitle}</title>
     <link rel="icon" type="image/svg+xml" href="https://www.paktum.ch/favicon.svg" />
-    {description && <meta name="description" content={description} />}
+    {metaDescription && <meta name="description" content={metaDescription} />}
     <link rel="canonical" href={SITE + canonicalPath} />
     <link rel="alternate" hreflang="de" href={SITE + deUrl} />
     {enUrl && <link rel="alternate" hreflang="en" href={SITE + enUrl} />}
     {esUrl && <link rel="alternate" hreflang="es" href={SITE + esUrl} />}
     <link rel="alternate" hreflang="x-default" href={SITE + (enUrl || deUrl)} />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={metaDescription} />
     <meta property="og:url" content={SITE + canonicalPath} />
     <meta property="og:image" content={`${SITE}/og-image.png`} />
     <meta property="og:site_name" content="Paktum" />
     <meta property="og:locale" content={ogLocale} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={metaDescription} />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
     <meta name="twitter:image" content={`${SITE}/og-image.png`} />
 
     <script is:inline src="https://web.cmp.usercentrics.eu/modules/autoblocker.js"></script>
