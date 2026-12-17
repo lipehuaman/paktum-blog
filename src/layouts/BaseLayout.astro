@@ -232,7 +232,7 @@ const LINKEDIN_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden=
     <link rel="alternate" hreflang="de" href={SITE + deUrl} />
     {enUrl && <link rel="alternate" hreflang="en" href={SITE + enUrl} />}
     {esUrl && <link rel="alternate" hreflang="es" href={SITE + esUrl} />}
-    <link rel="alternate" hreflang="x-default" href={SITE + deUrl} />
+    <link rel="alternate" hreflang="x-default" href={SITE + (enUrl || deUrl)} />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />

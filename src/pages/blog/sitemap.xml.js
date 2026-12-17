@@ -20,10 +20,10 @@ export async function GET() {
 
   const add = (loc, alts, lastmod) => {
     const links = alts.map((a) => `    <xhtml:link rel="alternate" hreflang="${a.lang}" href="${esc(a.href)}"/>`).join('\n');
-    const de = alts.find((a) => a.lang === 'de');
+    const def = alts.find((a) => a.lang === 'en') || alts.find((a) => a.lang === 'de');
     urls.push(
       `  <url>\n    <loc>${esc(loc)}</loc>\n${links}\n` +
-      (de ? `    <xhtml:link rel="alternate" hreflang="x-default" href="${esc(de.href)}"/>\n` : '') +
+      (def ? `    <xhtml:link rel="alternate" hreflang="x-default" href="${esc(def.href)}"/>\n` : '') +
       (lastmod ? `    <lastmod>${String(lastmod).slice(0,10)}</lastmod>\n` : '') +
       `  </url>`
     );
