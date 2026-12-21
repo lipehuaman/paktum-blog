@@ -64,3 +64,10 @@
 @media (max-width: 980px) { .blog-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .article h1, .article-body h2, .article-body h3, .post-card h2 { hyphens: auto; hyphenate-limit-chars: 14 5 5; } .blog-grid { grid-template-columns: 1fr; } .article { padding: 56px 16px 0; } .article h1 { font-size: 32px; line-height: 1.06; } .article-body h2 { font-size: 27px; } .article-foot { padding: 24px 16px; } .article-body { font-size: 17px; } }
 @media (prefers-reduced-motion: reduce) { .post-card, .post-card-media img, .cat-chip, .pager a { transition: none; } .post-card:hover, .post-card:hover .post-card-media img { transform: none; } }
+
+/* Touch targets: 44px, without changing how the pills look */
+.cat-chip { min-height: 44px; display: inline-flex; align-items: center; box-sizing: border-box; }
+.article-cat { position: relative; }
+.article-cat::after { content: ""; position: absolute; inset: -9px -6px; }
+.back-link { position: relative; }
+.back-link::after { content: ""; position: absolute; inset: -12px -6px; }
