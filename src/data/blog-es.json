@@ -930,7 +930,7 @@
                         },
                         "content": [
                           {
-                            "text": "Las facturas se generan automáticamente, el plan de bandas LED está vinculado al inventario y los datos de los socios y los contratos se encuentran en una misma herramienta.",
+                            "text": "Las facturas se generan automáticamente, el plan de vallas LED está vinculado al inventario y los datos de los socios y los contratos se encuentran en una misma herramienta.",
                             "type": "text"
                           }
                         ]
@@ -2866,7 +2866,7 @@
                         ]
                       },
                       {
-                        "text": " Incorporar bandas LED, zonas de hostelería y espacios publicitarios directamente en el plano del estadio",
+                        "text": " Incorporar vallas LED, zonas de hostelería y espacios publicitarios directamente en el plano del estadio",
                         "type": "text"
                       }
                     ]
