@@ -2,6 +2,578 @@
   "generatedAt": "2026-10-29T01:19:46.070Z",
   "posts": [
     {
+      "slug": "sponsoring-excel-grenzen",
+      "title": "Gestionar patrocinios en Excel: cuándo deja de ser suficiente",
+      "excerpt": "Para empezar con el patrocinio, Excel es suficiente. Estas siete señales muestran cuándo la hoja de cálculo da a tu club más trabajo del que ahorra.",
+      "category": "ratgeber",
+      "author": "Patrick Laux",
+      "published_date": "2026-12-22 00:00",
+      "cover": {
+        "filename": "https://a.storyblok.com/f/293217950640867/1600x900/595360af5e/cover-sponsoring-excel-grenzen.jpg",
+        "alt": "Tres versiones de la misma lista de patrocinadores en Excel, sobre fondo de Paktum"
+      },
+      "meta_title": "Gestionar patrocinios en Excel: 7 señales de que ya no basta",
+      "meta_description": "Para empezar con el patrocinio, Excel es suficiente. Estas siete señales muestran cuándo la hoja de cálculo da a tu club más trabajo del que ahorra.",
+      "available_en": true,
+      "body": {
+        "type": "doc",
+        "attrs": {
+          "backgroundColor": null
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Casi todos los clubes empiezan a gestionar sus patrocinios en Excel. Al principio es suficiente: la hoja se crea rápido, todos saben usarla y sirve bien para los primeros patrocinadores. Pero con cada nuevo patrocinador aumenta el trabajo. Estas siete señales indican que tu club necesita algo más que una hoja de cálculo.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "7 señales de que Excel ya no basta",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "ordered_list",
+            "attrs": {
+              "order": 1
+            },
+            "content": [
+              {
+                "type": "list_item",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "text": "Hay varias versiones de la misma lista.",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " «Patrocinadores_2026_final_v3.xlsx» está en el correo, en la unidad compartida y en un portátil. Nadie sabe con certeza cuál es la versión actual.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "text": "Se ha vendido dos veces la misma valla.",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Sin un inventario central, el equipo comercial no ve qué espacios están ya ocupados en la próxima jornada.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "text": "Los datos del contrato se introducen varias veces.",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Primero en la hoja de cálculo, luego en el contrato y, al final, otra vez en la factura. Cada vez que se copian, puede colarse un error.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "text": "Las contraprestaciones se pierden de vista.",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Los logotipos, las entradas y las publicaciones en redes sociales figuran en una columna, pero nadie tiene claro quién se encarga. Y, cuando toca renovar, falta la prueba de lo que se ha cumplido.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "text": "Las facturas se olvidan o se envían tarde.",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Los vencimientos están en la hoja de cálculo, pero nadie recibe un aviso. Así, al club le falta dinero que le corresponde.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "text": "Todo depende de lo que sabe una persona.",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Si está de vacaciones o deja el club, nadie sabe qué se acordó con cada patrocinador.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "text": "La junta directiva pide cifras y la respuesta tarda días.",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Hay que volver a reunir cada vez los ingresos, las facturas pendientes y la ocupación.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Si tu club cumple tres o más de estos puntos, la hoja de cálculo te cuesta más tiempo del que te ahorra.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Qué aporta el cambio",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "En la temporada 2023/24, un club de la segunda división alemana midió qué había cambiado con Paktum: 40 minutos menos de trabajo por contrato, un proceso de venta un 30 % más corto y un 85 % menos de trabajo de facturación. Además, salieron a la luz facturas por valor de 28.500 euros que nunca se habían emitido en la temporada anterior (",
+                "type": "text"
+              },
+              {
+                "text": "ver el caso práctico",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "/blog/es/rechnungsstellung-automatisieren",
+                      "uuid": null,
+                      "anchor": null,
+                      "target": "_self",
+                      "linktype": "url"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": ").",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "El cambio no tiene por qué ser un gran proyecto. En los Eisbären Bremerhaven duró 48 horas: el viernes, el patrocinio aún se gestionaba en Excel; el lunes por la mañana, ya en Paktum (",
+                "type": "text"
+              },
+              {
+                "text": "leer la historia",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "/blog/es/eisbaeren-bremerhaven-paktum",
+                      "uuid": null,
+                      "anchor": null,
+                      "target": "_self",
+                      "linktype": "url"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": ").",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Cómo hacer el cambio",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "ordered_list",
+            "attrs": {
+              "order": 1
+            },
+            "content": [
+              {
+                "type": "list_item",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "text": "Hazte una idea general.",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " ¿Qué listas, contratos y plantillas tenéis hoy?",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "text": "Empieza por el inventario.",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Tus derechos y espacios publicitarios son la base de todo lo demás.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "text": "Incorpora los contratos.",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Incluye todos los contratos en vigor, con sus contraprestaciones y vencimientos.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "text": "Define las funciones.",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " ¿Quién puede ver y editar qué?",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Encontrarás las instrucciones completas, en seis pasos, en nuestra ",
+                "type": "text"
+              },
+              {
+                "text": "guía de migración",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "/blog/es/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
+                      "uuid": null,
+                      "anchor": null,
+                      "target": "_self",
+                      "linktype": "url"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": ". En Paktum, nuestro equipo se encarga de pasar tus datos de Excel. La puesta en marcha dura entre una y cuatro semanas como máximo.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Preguntas frecuentes",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "¿Puedo pasar mis datos de Excel a un software de patrocinio?",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Sí. En Paktum, nuestro equipo pasa tus datos de Excel y de las herramientas que has usado hasta ahora.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "¿No basta Excel para los clubes pequeños?",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Con pocos patrocinadores y una sola persona a cargo, a menudo sí. En cuanto participan varias personas o vendes derechos para muchas jornadas, coordinarse lleva cada vez más tiempo.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "¿Cuál es la mayor ventaja frente a Excel?",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Introduces los datos una sola vez y los usas para el contrato, las contraprestaciones y la factura. Así ahorras tiempo y evitas errores.",
+                "type": "text"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "hsv-ev-paktum",
       "title": "Unas 30 secciones, un solo sistema: el HSV e.V. trabaja con Paktum",
       "excerpt": "El HSV e.V. reúne con Paktum en un solo lugar la gestión comercial de sus cerca de 30 secciones deportivas, con una mejor visión de conjunto y procesos más sencillos en el día a día.",
