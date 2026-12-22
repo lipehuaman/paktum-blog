@@ -53,14 +53,24 @@ function collectStrings(node, out) {
   if (Array.isArray(node.content)) node.content.forEach((n) => collectStrings(n, out));
 }
 
+// Los enlaces internos de un post en español apuntan a la versión en español.
+function esHref(href) {
+  if (href === 'https://www.paktum.ch/features') return 'https://www.paktum.ch/es/features';
+  return href.replace(/^\/blog\/(?!(?:en|es)(?:\/|$))/, '/blog/es/');
+}
+function esMarks(node) {
+  if (!Array.isArray(node.marks)) return node;
+  return { ...node, marks: node.marks.map((m) => (typeof m.attrs?.href === 'string' ? { ...m, attrs: { ...m.attrs, href: esHref(m.attrs.href) } } : m)) };
+}
+
 function translateNode(node, cache) {
   if (Array.isArray(node)) return node.map((n) => translateNode(n, cache));
   if (!node || typeof node !== 'object') return node;
   if (node.type === 'code_block') return node;
   if (node.type === 'text' && typeof node.text === 'string') {
     const hasCode = Array.isArray(node.marks) && node.marks.some((m) => m.type === 'code');
-    if (!hasCode && node.text.trim() && cache[node.text]) return { ...node, text: cache[node.text] };
-    return node;
+    if (!hasCode && node.text.trim() && cache[node.text]) return { ...esMarks(node), text: cache[node.text] };
+    return esMarks(node);
   }
   const copy = { ...node };
   if (Array.isArray(node.content)) copy.content = node.content.map((n) => translateNode(n, cache));

@@ -2,6 +2,443 @@
   "generatedAt": "2026-10-29T01:19:46.070Z",
   "posts": [
     {
+      "slug": "hsv-ev-paktum",
+      "title": "Unas 30 secciones, un solo sistema: el HSV e.V. trabaja con Paktum",
+      "excerpt": "El HSV e.V. reúne con Paktum en un solo lugar la gestión comercial de sus cerca de 30 secciones deportivas, con una mejor visión de conjunto y procesos más sencillos en el día a día.",
+      "category": "partnerschaften",
+      "author": "Patrick Laux",
+      "published_date": "2026-10-29 09:00",
+      "cover": {
+        "filename": "https://a.storyblok.com/f/293217950640867/1600x900/8956c8aa0d/cover-hsv-ev-paktum.jpg",
+        "alt": "Logotipos de Paktum y del Hamburger SV"
+      },
+      "meta_title": "El HSV e.V. trabaja con Paktum | Paktum",
+      "meta_description": "El HSV e.V. dirige con Paktum la gestión comercial de sus cerca de 30 secciones. Así se adapta Paktum a las estructuras de club más complejas.",
+      "available_en": true,
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "El Hamburger Sport-Verein e.V. da un paso más en la gestión comercial con Paktum. El software reúne en un solo lugar toda la actividad del club con sus patrocinadores y ofrece al HSV e.V. y a sus cerca de 30 secciones deportivas una mejor visión de conjunto y procesos más sencillos en el día a día.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "blockquote",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Lo más importante en pocas palabras",
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "bold"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "bullet_list",
+                "content": [
+                  {
+                    "type": "list_item",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "textAlign": null
+                        },
+                        "content": [
+                          {
+                            "text": "El HSV e.V. ya trabaja con Paktum.",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list_item",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "textAlign": null
+                        },
+                        "content": [
+                          {
+                            "text": "Los patrocinadores, contratos, derechos y facturas del club están centralizados en un solo lugar.",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list_item",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "textAlign": null
+                        },
+                        "content": [
+                          {
+                            "text": "La gestión comercial se coordina de forma conjunta para cerca de 30 secciones deportivas.",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list_item",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "textAlign": null
+                        },
+                        "content": [
+                          {
+                            "text": "Paktum no solo se adapta a un club clásico de fútbol o balonmano, sino también a estructuras de club complejas.",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Un club, muchos deportes",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "El HSV e.V. es mucho más que fútbol. Sus miembros practican deporte en cerca de 30 secciones. Para la gestión comercial, eso significa muchos patrocinadores, prestaciones distintas y personas de contacto en diferentes áreas del club. Sin un sistema central, todo acaba rápidamente repartido entre listas y carpetas.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Con Paktum, todo queda ahora conectado:",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "bullet_list",
+            "content": [
+              {
+                "type": "list_item",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "text": "Patrocinadores de un vistazo:",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " todos los patrocinadores y contactos del club en un solo lugar",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "text": "Contratos y prestaciones:",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " las prestaciones y los plazos acordados se pueden consultar en cualquier momento",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "text": "Derechos y superficies:",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " se ve qué está vendido y qué sigue disponible",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "text": "Facturas:",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " se generan automáticamente a partir de los contratos, con conexión a la contabilidad",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "«Las soluciones digitales nos permiten hacer muchos procesos más sencillos y eficientes. Sobre todo por la diversidad de nuestro club, Paktum nos ayuda a seguir desarrollando nuestra gestión comercial de forma global y a prepararla para el futuro», afirma Kumar Tschana, director general del HSV e.V.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "attrs": {
+              "id": 235819198244917,
+              "alt": "Imagen de bienvenida a bordo con los logotipos de Sport im HSV y Paktum",
+              "src": "https://a.storyblok.com/f/293217950640867/1326x1660/321d3a0a07/partnerschaft-hsv-ev-paktum.jpg",
+              "title": "",
+              "source": "",
+              "copyright": "",
+              "meta_data": {
+                "alt": "Imagen de bienvenida a bordo con los logotipos de Sport im HSV y Paktum",
+                "title": "",
+                "source": "",
+                "copyright": ""
+              }
+            }
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Por qué los clubes polideportivos tienen necesidades especiales",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Muchas herramientas de patrocinio están pensadas para un club típico, con un equipo, un estadio y un día de partido. Un club polideportivo funciona de otra manera. Los patrocinadores apoyan a secciones concretas o a todo el club, hay derechos en distintos pabellones e instalaciones, y a menudo cada acuerdo depende de una persona diferente.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Paktum es lo bastante flexible para reflejar este tipo de estructuras. La forma de organizar patrocinadores, derechos y contratos se adapta al club, y no al revés. Así, el HSV e.V. dirige su gestión comercial de forma global sin perder de vista lo que ocurre en cada sección.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "«El HSV e.V. demuestra lo diverso que es el trabajo de un club. Desde el principio quisimos dar respuesta no solo a un club clásico de fútbol o balonmano, sino también a clubes con muchas secciones y estructuras complejas. Nos alegra mucho que el HSV e.V. confíe en Paktum para ello. Gracias a Kumar Tschana y a su equipo por la confianza», afirma Patrick Laux, fundador y director general de Paktum.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Hamburgo, cada vez más Paktum",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "Con el HSV e.V., otra organización deportiva de Hamburgo trabaja con Paktum, después de la ",
+                "type": "text"
+              },
+              {
+                "text": "Federación de Fútbol de Hamburgo",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "/blog/es/hamburger-fussball-verband-paktum",
+                      "uuid": "9410d890-5db8-42d1-96ba-f2601c407b52",
+                      "anchor": null,
+                      "target": "_self",
+                      "linktype": "story"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": " y la ",
+                "type": "text"
+              },
+              {
+                "text": "Fundación Leistungssport Hamburg",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "/blog/es/stiftung-leistungssport-hamburg-paktum",
+                      "uuid": "1f5c8f48-8b5e-429e-85e9-2745ba24a5e8",
+                      "anchor": null,
+                      "target": "_self",
+                      "linktype": "story"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": ". Estamos deseando colaborar con el equipo del HSV e.V.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "textAlign": null
+            },
+            "content": [
+              {
+                "text": "¿Tu club tiene muchas secciones y todavía más patrocinadores?",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ]
+              },
+              {
+                "text": " Reserva una demostración con Paktum. Te mostraremos cómo organizar con claridad incluso las estructuras de club más complejas.",
+                "type": "text"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "bremer-fussball-verband-paktum",
       "title": "Federación de Fútbol de Bremen: plan de vallas publicitarias, socios y contratos, todo en un solo lugar",
       "excerpt": "La Federación de Fútbol de Bremen gestiona ahora de forma centralizada en Paktum las vallas publicitarias LED, los contactos con los patrocinadores y los contratos para el fútbol amateur de Bremen.",
@@ -304,7 +741,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/saarlaendischer-fussball-verband-paktum",
+                      "href": "/blog/es/saarlaendischer-fussball-verband-paktum",
                       "uuid": "c9c62b31-3ed0-4175-aca7-c11eab7a512d",
                       "anchor": null,
                       "target": "_self",
@@ -1861,7 +2298,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/saarlaendischer-fussball-verband-paktum",
+                      "href": "/blog/es/saarlaendischer-fussball-verband-paktum",
                       "uuid": "c9c62b31-3ed0-4175-aca7-c11eab7a512d",
                       "anchor": null,
                       "target": "_self",
@@ -2925,7 +3362,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/e-rechnungspflicht-vereine",
+                      "href": "/blog/es/e-rechnungspflicht-vereine",
                       "uuid": "c6f429eb-92bb-4a22-b393-946eaf68466d",
                       "anchor": null,
                       "target": "_self",
@@ -3691,7 +4128,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
+                      "href": "/blog/es/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
                       "uuid": "28ac50bb-7ac0-4750-8e73-e51f42f8d3cf",
                       "anchor": null,
                       "target": "_self",
@@ -4450,7 +4887,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/e-rechnungspflicht-vereine",
+                      "href": "/blog/es/e-rechnungspflicht-vereine",
                       "uuid": "c6f429eb-92bb-4a22-b393-946eaf68466d",
                       "anchor": null,
                       "target": "_self",
@@ -5175,7 +5612,7 @@
                           {
                             "type": "link",
                             "attrs": {
-                              "href": "/blog/e-rechnungspflicht-vereine",
+                              "href": "/blog/es/e-rechnungspflicht-vereine",
                               "uuid": "c6f429eb-92bb-4a22-b393-946eaf68466d",
                               "anchor": null,
                               "target": "_self",
@@ -5524,7 +5961,7 @@
                           {
                             "type": "link",
                             "attrs": {
-                              "href": "/blog/rechnungsstellung-automatisieren",
+                              "href": "/blog/es/rechnungsstellung-automatisieren",
                               "uuid": "f7240071-b6f5-4db4-9a41-e6bee3bf9f4c",
                               "anchor": null,
                               "target": "_self",
@@ -5845,7 +6282,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsoringverwaltung-agenturen",
+                      "href": "/blog/es/sponsoringverwaltung-agenturen",
                       "uuid": "2feecc04-5719-4eae-be4f-ad3af0f12329",
                       "anchor": null,
                       "target": "_self",
@@ -6010,7 +6447,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/rechnungsstellung-automatisieren",
+                      "href": "/blog/es/rechnungsstellung-automatisieren",
                       "uuid": "f7240071-b6f5-4db4-9a41-e6bee3bf9f4c",
                       "anchor": null,
                       "target": "_self",
@@ -6436,7 +6873,7 @@
                           {
                             "type": "link",
                             "attrs": {
-                              "href": "/blog/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
+                              "href": "/blog/es/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
                               "uuid": "28ac50bb-7ac0-4750-8e73-e51f42f8d3cf",
                               "anchor": "was-ist-sponsoringverwaltung",
                               "target": "_self",
@@ -6465,7 +6902,7 @@
                           {
                             "type": "link",
                             "attrs": {
-                              "href": "/blog/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
+                              "href": "/blog/es/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
                               "uuid": "28ac50bb-7ac0-4750-8e73-e51f42f8d3cf",
                               "anchor": "warum-wird-sponsoring-zum-thema",
                               "target": "_self",
@@ -7164,7 +7601,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "https://www.paktum.ch/features",
+                      "href": "https://www.paktum.ch/es/features",
                       "uuid": null,
                       "anchor": null,
                       "target": "_self",
@@ -7472,7 +7909,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsoringverwaltung-agenturen",
+                      "href": "/blog/es/sponsoringverwaltung-agenturen",
                       "uuid": "2feecc04-5719-4eae-be4f-ad3af0f12329",
                       "anchor": null,
                       "target": "_self",
@@ -7579,7 +8016,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/rechnungsstellung-automatisieren",
+                      "href": "/blog/es/rechnungsstellung-automatisieren",
                       "uuid": "f7240071-b6f5-4db4-9a41-e6bee3bf9f4c",
                       "anchor": null,
                       "target": "_self",
@@ -7599,7 +8036,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/e-rechnungspflicht-vereine",
+                      "href": "/blog/es/e-rechnungspflicht-vereine",
                       "uuid": "c6f429eb-92bb-4a22-b393-946eaf68466d",
                       "anchor": null,
                       "target": "_self",
@@ -7692,7 +8129,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsoring-roi-messen-5-kennzahlen-die-wirklich-zaehlen",
+                      "href": "/blog/es/sponsoring-roi-messen-5-kennzahlen-die-wirklich-zaehlen",
                       "uuid": "5f5896cc-0482-456d-a5c7-bd7bf5444b8f",
                       "anchor": null,
                       "target": "_self",
@@ -7903,7 +8340,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
+                      "href": "/blog/es/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
                       "uuid": "10f59159-10af-4af3-ba24-dfc8b81f7db2",
                       "anchor": null,
                       "target": "_self",
@@ -8061,7 +8498,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/e-rechnungspflicht-vereine",
+                      "href": "/blog/es/e-rechnungspflicht-vereine",
                       "uuid": "c6f429eb-92bb-4a22-b393-946eaf68466d",
                       "anchor": null,
                       "target": "_self",
@@ -8181,7 +8618,7 @@
                           {
                             "type": "link",
                             "attrs": {
-                              "href": "/blog/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
+                              "href": "/blog/es/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
                               "uuid": "10f59159-10af-4af3-ba24-dfc8b81f7db2",
                               "anchor": null,
                               "target": "_self",
@@ -8210,7 +8647,7 @@
                           {
                             "type": "link",
                             "attrs": {
-                              "href": "/blog/rechnungsstellung-automatisieren",
+                              "href": "/blog/es/rechnungsstellung-automatisieren",
                               "uuid": "f7240071-b6f5-4db4-9a41-e6bee3bf9f4c",
                               "anchor": null,
                               "target": "_self",
@@ -8239,7 +8676,7 @@
                           {
                             "type": "link",
                             "attrs": {
-                              "href": "/blog/e-rechnungspflicht-vereine",
+                              "href": "/blog/es/e-rechnungspflicht-vereine",
                               "uuid": "c6f429eb-92bb-4a22-b393-946eaf68466d",
                               "anchor": null,
                               "target": "_self",
@@ -8268,7 +8705,7 @@
                           {
                             "type": "link",
                             "attrs": {
-                              "href": "/blog/sponsoringverwaltung-agenturen",
+                              "href": "/blog/es/sponsoringverwaltung-agenturen",
                               "uuid": "2feecc04-5719-4eae-be4f-ad3af0f12329",
                               "anchor": null,
                               "target": "_self",
@@ -8643,7 +9080,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
+                      "href": "/blog/es/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
                       "uuid": "28ac50bb-7ac0-4750-8e73-e51f42f8d3cf",
                       "anchor": null,
                       "target": "_self",
@@ -9520,7 +9957,7 @@
                           {
                             "type": "link",
                             "attrs": {
-                              "href": "/blog/sponsoringverwaltung-agenturen",
+                              "href": "/blog/es/sponsoringverwaltung-agenturen",
                               "uuid": "2feecc04-5719-4eae-be4f-ad3af0f12329",
                               "anchor": null,
                               "target": "_self",
@@ -9783,7 +10220,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
+                      "href": "/blog/es/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
                       "uuid": "10f59159-10af-4af3-ba24-dfc8b81f7db2",
                       "anchor": null,
                       "target": "_self",
@@ -9949,7 +10386,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/rechnungsstellung-automatisieren",
+                      "href": "/blog/es/rechnungsstellung-automatisieren",
                       "uuid": "f7240071-b6f5-4db4-9a41-e6bee3bf9f4c",
                       "anchor": null,
                       "target": "_self",
@@ -10964,7 +11401,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
+                      "href": "/blog/es/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
                       "uuid": "28ac50bb-7ac0-4750-8e73-e51f42f8d3cf",
                       "anchor": null,
                       "target": "_self",
@@ -11513,7 +11950,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
+                      "href": "/blog/es/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
                       "uuid": "10f59159-10af-4af3-ba24-dfc8b81f7db2",
                       "anchor": null,
                       "target": "_self",
@@ -11991,7 +12428,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/e-rechnungspflicht-vereine",
+                      "href": "/blog/es/e-rechnungspflicht-vereine",
                       "uuid": "c6f429eb-92bb-4a22-b393-946eaf68466d",
                       "anchor": null,
                       "target": "_self",
@@ -12224,7 +12661,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsoringverwaltung-agenturen",
+                      "href": "/blog/es/sponsoringverwaltung-agenturen",
                       "uuid": "2feecc04-5719-4eae-be4f-ad3af0f12329",
                       "anchor": null,
                       "target": "_self",
@@ -12724,7 +13161,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
+                      "href": "/blog/es/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
                       "uuid": "28ac50bb-7ac0-4750-8e73-e51f42f8d3cf",
                       "anchor": null,
                       "target": "_self",
@@ -13556,7 +13993,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
+                      "href": "/blog/es/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
                       "uuid": "10f59159-10af-4af3-ba24-dfc8b81f7db2",
                       "anchor": null,
                       "target": "_self",
@@ -14392,7 +14829,7 @@
                           {
                             "type": "link",
                             "attrs": {
-                              "href": "/blog/rechnungsstellung-automatisieren",
+                              "href": "/blog/es/rechnungsstellung-automatisieren",
                               "uuid": "f7240071-b6f5-4db4-9a41-e6bee3bf9f4c",
                               "anchor": null,
                               "target": "_self",
@@ -14517,7 +14954,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/e-rechnungspflicht-vereine",
+                      "href": "/blog/es/e-rechnungspflicht-vereine",
                       "uuid": "c6f429eb-92bb-4a22-b393-946eaf68466d",
                       "anchor": null,
                       "target": "_self",
@@ -14902,7 +15339,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
+                      "href": "/blog/es/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
                       "uuid": "28ac50bb-7ac0-4750-8e73-e51f42f8d3cf",
                       "anchor": null,
                       "target": "_self",
@@ -15610,7 +16047,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/rechnungsstellung-automatisieren",
+                      "href": "/blog/es/rechnungsstellung-automatisieren",
                       "uuid": "f7240071-b6f5-4db4-9a41-e6bee3bf9f4c",
                       "anchor": null,
                       "target": "_self",
@@ -15847,7 +16284,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
+                      "href": "/blog/es/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
                       "uuid": "28ac50bb-7ac0-4750-8e73-e51f42f8d3cf",
                       "anchor": null,
                       "target": "_self",
@@ -17584,7 +18021,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/rechnungsstellung-automatisieren",
+                      "href": "/blog/es/rechnungsstellung-automatisieren",
                       "uuid": "f7240071-b6f5-4db4-9a41-e6bee3bf9f4c",
                       "anchor": null,
                       "target": "_self",
@@ -18632,7 +19069,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
+                      "href": "/blog/es/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
                       "uuid": "10f59159-10af-4af3-ba24-dfc8b81f7db2",
                       "anchor": null,
                       "target": "_self",
@@ -18862,7 +19299,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsoringverwaltung-agenturen",
+                      "href": "/blog/es/sponsoringverwaltung-agenturen",
                       "uuid": "2feecc04-5719-4eae-be4f-ad3af0f12329",
                       "anchor": null,
                       "target": "_self",
@@ -21642,7 +22079,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/wie-paktum-beim-ssv-ulm-entstanden-ist",
+                      "href": "/blog/es/wie-paktum-beim-ssv-ulm-entstanden-ist",
                       "uuid": "fa34ed07-da11-4f51-903a-75afeb5f165e",
                       "anchor": null,
                       "target": "_self",
@@ -22460,7 +22897,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
+                      "href": "/blog/es/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
                       "uuid": "10f59159-10af-4af3-ba24-dfc8b81f7db2",
                       "anchor": null,
                       "target": "_self",
@@ -23137,7 +23574,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
+                      "href": "/blog/es/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen",
                       "uuid": "28ac50bb-7ac0-4750-8e73-e51f42f8d3cf",
                       "anchor": null,
                       "target": "_self",
@@ -23863,7 +24300,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "/blog/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
+                      "href": "/blog/es/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen",
                       "uuid": "10f59159-10af-4af3-ba24-dfc8b81f7db2",
                       "anchor": null,
                       "target": "_self",
