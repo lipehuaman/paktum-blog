@@ -54,13 +54,14 @@ function collectStrings(node, out) {
 }
 
 // Los enlaces internos de un post en español apuntan a la versión en español.
-function esHref(href) {
+function esHref(href, text) {
   if (href === 'https://www.paktum.ch/features') return 'https://www.paktum.ch/es/features';
+  if (href === 'https://www.paktum.ch') return text === 'Demo bei Paktum' ? 'https://www.paktum.ch/es/book-a-demo' : 'https://www.paktum.ch/es';
   return href.replace(/^\/blog\/(?!(?:en|es)(?:\/|$))/, '/blog/es/');
 }
 function esMarks(node) {
   if (!Array.isArray(node.marks)) return node;
-  return { ...node, marks: node.marks.map((m) => (typeof m.attrs?.href === 'string' ? { ...m, attrs: { ...m.attrs, href: esHref(m.attrs.href) } } : m)) };
+  return { ...node, marks: node.marks.map((m) => (typeof m.attrs?.href === 'string' ? { ...m, attrs: { ...m.attrs, href: esHref(m.attrs.href, node.text) } } : m)) };
 }
 
 function translateNode(node, cache) {

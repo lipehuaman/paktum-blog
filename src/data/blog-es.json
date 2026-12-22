@@ -600,7 +600,7 @@
                     },
                     "content": [
                       {
-                        "text": "Planificación de las bandas de LED:",
+                        "text": "Planificación de las vallas LED:",
                         "type": "text",
                         "marks": [
                           {
@@ -1005,7 +1005,7 @@
                     },
                     "content": [
                       {
-                        "text": "Plano de las bandas LED del inventario:",
+                        "text": "Plano de las vallas LED a partir del inventario:",
                         "type": "text",
                         "marks": [
                           {
@@ -3352,7 +3352,7 @@
             },
             "content": [
               {
-                "text": "Esto incluye también la facturación. Paktum genera facturas electrónicas en formato XRechnung o ZUGFeRD según la norma EN 16931, las valida según las normas oficiales de KoSIT o transfiere los datos a herramientas de contabilidad como sevdesk, Lexware o easybill. En nuestro artículo sobre ",
+                "text": "Esto incluye también la facturación. Paktum genera facturas electrónicas en formato XRechnung o ZUGFeRD según la norma EN 16931, las valida según las normas oficiales de KoSIT o transfiere los datos a herramientas de contabilidad como sevdesk, Lexware o easybill. Más información en: ",
                 "type": "text"
               },
               {
@@ -3372,7 +3372,7 @@
                 ]
               },
               {
-                "text": " En resumen.",
+                "text": ".",
                 "type": "text"
               }
             ]
@@ -4118,7 +4118,7 @@
             },
             "content": [
               {
-                "text": "Esta guía explica, en seis pasos, cómo los clubes profesionales y las agencias de marketing pueden migrar la gestión de sus patrocinadores de Excel a una solución profesional. Las cifras finales proceden de un proyecto de migración real llevado a cabo en un club de fútbol de la 2.ª Bundesliga. Como proveedores de soluciones de gestión de patrocinios, escribimos aquí basándonos en la experiencia práctica de nuestros proyectos de migración. Para obtener una visión general del tema en su conjunto, consulta el ",
+                "text": "Esta guía explica, en seis pasos, cómo los clubes profesionales y las agencias de marketing pueden migrar la gestión de sus patrocinadores de Excel a una solución profesional. Las cifras finales proceden de un proyecto de migración real llevado a cabo en un club de fútbol de la 2.ª Bundesliga. Como proveedores de soluciones de gestión de patrocinios, escribimos aquí basándonos en la experiencia práctica de nuestros proyectos de migración. Para obtener una visión general del tema en su conjunto, consulta la ",
                 "type": "text"
               },
               {
@@ -5266,7 +5266,7 @@
                         ]
                       },
                       {
-                        "text": " ¿Conoces el precio vigente actualmente de cada banda, cada logia y cada paquete de camisetas? Todo lo que no vaya acompañado de un recibo será revisado o eliminado.",
+                        "text": " ¿Conoces el precio vigente actualmente de cada valla, cada palco y cada paquete de camisetas? Todo lo que no esté respaldado por un documento será revisado o eliminado.",
                         "type": "text"
                       }
                     ]
@@ -5606,7 +5606,7 @@
                         "type": "text"
                       },
                       {
-                        "text": "Artículo sobre la obligación de facturar electrónicamente para los clubes deportivos",
+                        "text": "artículo sobre la obligación de facturar electrónicamente para los clubes deportivos",
                         "type": "text",
                         "marks": [
                           {
@@ -6339,7 +6339,7 @@
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "https://www.paktum.ch",
+                      "href": "https://www.paktum.ch/es",
                       "uuid": null,
                       "anchor": null,
                       "target": null,
@@ -7591,11 +7591,11 @@
                 }
               },
               {
-                "text": "En nuestros proyectos, el mayor impacto no se produce en una sola fase, sino en las transiciones. Cuando el contrato firmado bloquea automáticamente el inventario, genera tareas y rellena el plan de facturación, desaparece el trabajo manual posterior. Esta cadena se puede representar en un sistema de gestión de patrocinios como Paktum en un único lugar, tal y como lo hace el ",
+                "text": "En nuestros proyectos, el mayor impacto no se produce en una sola fase, sino en las transiciones. Cuando el contrato firmado bloquea automáticamente el inventario, genera tareas y rellena el plan de facturación, desaparece el trabajo manual posterior. Esta cadena se puede representar en un sistema de gestión de patrocinios como Paktum en un único lugar, como muestra el ",
                 "type": "text"
               },
               {
-                "text": "Resumen de características",
+                "text": "resumen de funciones",
                 "type": "text",
                 "marks": [
                   {
@@ -7611,7 +7611,7 @@
                 ]
               },
               {
-                "text": " muestra.",
+                "text": ".",
                 "type": "text"
               }
             ]
@@ -7636,7 +7636,7 @@
             },
             "content": [
               {
-                "text": "Tratas el inventario como si fuera stock: cada banda, cada palco, cada lote de camisetas como una partida con precio, unidad y cupo. Solo así evitas vender dos veces el mismo espacio y no dejas ninguno sin utilizar. Alrededor del 60 % de los clubes deportivos de base reciben patrocinios, con una media de unos 8.400 euros por club (estudio de la VSA, 2026).",
+                "text": "Tratas el inventario como si fuera stock: cada valla, cada palco, cada paquete de camisetas como una partida con precio, unidad y cupo. Solo así evitas vender dos veces el mismo espacio y no dejas ninguno sin utilizar. Alrededor del 60 % de los clubes deportivos de base reciben patrocinios, con una media de unos 8.400 euros por club (estudio de la VSA, 2026).",
                 "type": "text"
               }
             ]
@@ -7718,7 +7718,7 @@
                     },
                     "content": [
                       {
-                        "text": "Atar bien los fardos:",
+                        "text": "Armar bien los paquetes:",
                         "type": "text",
                         "marks": [
                           {
@@ -7733,18 +7733,6 @@
                     ]
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "attrs": {
-              "textAlign": null
-            },
-            "content": [
-              {
-                "text": "[CAPTURA DE PANTALLA: Planificador visual de ubicaciones en Paktum, plano de un estadio o hipódromo con espacios publicitarios ocupados y libres. Texto alternativo: «Planificador interactivo de ubicaciones con espacios publicitarios ocupados y libres marcados con colores en un plano del recinto»]",
-                "type": "text"
               }
             ]
           },
@@ -7792,7 +7780,7 @@
             },
             "content": [
               {
-                "text": "Los patrocinadores se consiguen mediante un proceso de venta, no como si fueras un suplicante. La oferta, el precio, el proceso de negociación y el cierre siguen las mismas reglas que en la venta clásica. La demanda existe: alrededor del 60 % de los clubes deportivos de base ya reciben patrocinio (estudio de la VSA, 2026). El escollo rara vez es el interés, sino la estructura que hay detrás.",
+                "text": "Los patrocinadores se consiguen mediante un proceso de venta, no pidiendo favores. La oferta, el precio, el proceso de negociación y el cierre siguen las mismas reglas que en la venta clásica. La demanda existe: alrededor del 60 % de los clubes deportivos de base ya reciben patrocinio (estudio de la VSA, 2026). El escollo rara vez es el interés, sino la estructura que hay detrás.",
                 "type": "text"
               }
             ]
@@ -7899,7 +7887,7 @@
             },
             "content": [
               {
-                "text": "En el caso de las agencias, se añade una dimensión adicional. Quien gestiona varios clubes o ligas necesita bases de datos separadas para cada cliente y, al mismo tiempo, una visión global. Infront colabora con Paktum como socio de desarrollo para agencias. El artículo sobre ",
+                "text": "En el caso de las agencias, se añade una dimensión adicional. Quien gestiona varios clubes o ligas necesita bases de datos separadas para cada cliente y, al mismo tiempo, una visión global. Infront colabora con Paktum como socio de desarrollo para agencias. Más información en: ",
                 "type": "text"
               },
               {
@@ -8006,7 +7994,7 @@
             },
             "content": [
               {
-                "text": "En el artículo sobre ",
+                "text": "Cómo automatizar la facturación, paso a paso: ",
                 "type": "text"
               },
               {
@@ -8026,7 +8014,7 @@
                 ]
               },
               {
-                "text": ". El artículo sobre la obligación de facturar electrónicamente para las asociaciones explica en detalle lo que esto supone: ",
+                "text": ". Qué supone la factura electrónica para los clubes: ",
                 "type": "text"
               },
               {
@@ -8119,7 +8107,7 @@
             },
             "content": [
               {
-                "text": "En el pilar se explica en profundidad cómo establecer los KPI y las previsiones. ",
+                "text": "Cómo establecer los KPI y las previsiones, en detalle: ",
                 "type": "text"
               },
               {
@@ -8188,124 +8176,6 @@
             },
             "content": [
               {
-                "text": "<figure>",
-                "type": "text"
-              },
-              {
-                "type": "hard_break"
-              },
-              {
-                "text": "<svg viewBox=“0 0 680 200” xmlns=“",
-                "type": "text"
-              },
-              {
-                "text": "http://www.w3.org/2000/svg",
-                "type": "text"
-              },
-              {
-                "text": "» role=«img» aria-label=«Gráfico de barras horizontal: Tras la implantación de Paktum en un club de Segunda División, el tiempo dedicado por contrato se redujo en 40 minutos, el proceso de venta se acortó un 30 % y el trabajo de facturación se redujo en un 85 %.” font-family=“sans-serif”>",
-                "type": "text"
-              },
-              {
-                "type": "hard_break"
-              },
-              {
-                "text": "<text x=“0” y=“18” font-size=“15” font-weight=“600” fill=“#888”>Resultados tras la implantación (club de la 2.ª Bundesliga)</text>",
-                "type": "text"
-              },
-              {
-                "type": "hard_break"
-              },
-              {
-                "text": "<text x=“0” y=“58” font-size=“13” fill=“#888”>Tiempo necesario para redactar un contrato</text>",
-                "type": "text"
-              },
-              {
-                "type": "hard_break"
-              },
-              {
-                "text": "<rect x=\"0\" y=\"66\" width=\"200\" height=\"22\" rx=\"4\" fill=\"#C4B5FD\"/>",
-                "type": "text"
-              },
-              {
-                "type": "hard_break"
-              },
-              {
-                "text": "<text x=“212” y=“82” font-size=“13” font-weight=“600” fill=“#888”>−40 min.</text>",
-                "type": "text"
-              },
-              {
-                "type": "hard_break"
-              },
-              {
-                "text": "<text x=\"0\" y=\"112\" font-size=\"13\" fill=\"#888\">Duración del proceso de venta</text>",
-                "type": "text"
-              },
-              {
-                "type": "hard_break"
-              },
-              {
-                "text": "<rect x=\"0\" y=\"120\" width=\"126\" height=\"22\" rx=\"4\" fill=\"#A78BFA\"/>",
-                "type": "text"
-              },
-              {
-                "type": "hard_break"
-              },
-              {
-                "text": "<text x=“138” y=“136” font-size=“13” font-weight=“600” fill=“#888”>−30 %</text>",
-                "type": "text"
-              },
-              {
-                "type": "hard_break"
-              },
-              {
-                "text": "<text x=“0” y=“166” font-size=“13” fill=“#888”>Gastos de facturación</text>",
-                "type": "text"
-              },
-              {
-                "type": "hard_break"
-              },
-              {
-                "text": "<rect x=\"0\" y=\"174\" width=\"357\" height=\"22\" rx=\"4\" fill=\"#8B7CF6\"/>",
-                "type": "text"
-              },
-              {
-                "type": "hard_break"
-              },
-              {
-                "text": "<text x=“369” y=“190” font-size=“13” font-weight=“600” fill=“#888”>−85 %</text>",
-                "type": "text"
-              },
-              {
-                "type": "hard_break"
-              },
-              {
-                "text": "</svg>",
-                "type": "text"
-              },
-              {
-                "type": "hard_break"
-              },
-              {
-                "text": "<figcaption>Fuente: Datos de clientes de Paktum (anonimizados), club de la 2.ª Bundesliga, temporada 23/24</figcaption>",
-                "type": "text"
-              },
-              {
-                "type": "hard_break"
-              },
-              {
-                "text": "</figure>",
-                "type": "text"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "attrs": {
-              "textAlign": null
-            },
-            "content": [
-              {
                 "text": "Un CRM estándar es un paso intermedio que, a menudo, no resulta suficiente. Gestiona los contactos y las operaciones, pero no incluye cuotas, ni la lógica de rescisión, ni la facturación electrónica.",
                 "type": "text"
               }
@@ -8330,7 +8200,7 @@
             },
             "content": [
               {
-                "text": "El artículo describe el proceso concreto de transición ",
+                "text": "El proceso de cambio, paso a paso: ",
                 "type": "text"
               },
               {
@@ -8488,7 +8358,7 @@
             },
             "content": [
               {
-                "text": "La recepción es obligatoria desde el 1 de enero de 2025. Su expedición será obligatoria a partir del 1 de enero de 2027 para las empresas con una facturación superior a 800 000 euros en el ejercicio anterior, y a partir del 1 de enero de 2028 se aplicará íntegramente en el ámbito B2B (Ministerio Federal de Hacienda, datos de marzo de 2026). En el artículo sobre ",
+                "text": "La recepción es obligatoria desde el 1 de enero de 2025. Su expedición será obligatoria a partir del 1 de enero de 2027 para las empresas con una facturación superior a 800 000 euros en el ejercicio anterior, y a partir del 1 de enero de 2028 se aplicará íntegramente en el ámbito B2B (Ministerio Federal de Hacienda, datos de marzo de 2026). Más información en: ",
                 "type": "text"
               },
               {
@@ -8561,13 +8431,13 @@
                 "type": "text"
               },
               {
-                "text": "Manifestación en Paktum",
+                "text": "demo de Paktum",
                 "type": "text",
                 "marks": [
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "https://www.paktum.ch",
+                      "href": "https://www.paktum.ch/es/book-a-demo",
                       "uuid": null,
                       "anchor": null,
                       "target": null,
@@ -8589,7 +8459,7 @@
             },
             "content": [
               {
-                "text": "Seguir leyendo (Hub):",
+                "text": "Seguir leyendo:",
                 "type": "text",
                 "marks": [
                   {
@@ -9070,7 +8940,7 @@
             },
             "content": [
               {
-                "text": "Con Paktum estamos desarrollando un sistema de gestión de patrocinios que genera facturas de patrocinio en formato XRechnung y ZUGFeRD. Aquí se explica lo que dicen la ley, el Ministerio Federal de Hacienda (BMF) y las federaciones deportivas regionales. La visión general la ofrece el ",
+                "text": "Con Paktum estamos desarrollando un sistema de gestión de patrocinios que genera facturas de patrocinio en formato XRechnung y ZUGFeRD. Aquí se explica lo que dicen la ley, el Ministerio Federal de Hacienda (BMF) y las federaciones deportivas regionales. La visión general la ofrece la ",
                 "type": "text"
               },
               {
@@ -9684,7 +9554,7 @@
             },
             "content": [
               {
-                "text": "Por regla general, sí. Las asociaciones sin ánimo de lucro se consideran empresas si no desarrollan su actividad exclusivamente en el ámbito ideológico (LSB de Baja Sajonia, VIBSS, 2026). Quien vende derechos de publicidad en las bandas, en las camisetas o servicios de hospitalidad, prácticamente siempre lo es. Lo decisivo es dónde se clasifica fiscalmente un ingreso:",
+                "text": "Por regla general, sí. Las asociaciones sin ánimo de lucro se consideran empresas si no desarrollan su actividad exclusivamente en el ámbito ideológico (LSB de Baja Sajonia, VIBSS, 2026). Quien vende derechos de publicidad en las vallas, en las camisetas o servicios de hospitalidad, prácticamente siempre lo es. Lo decisivo es dónde se clasifica fiscalmente un ingreso:",
                 "type": "text"
               }
             ]
@@ -10486,13 +10356,13 @@
                 "type": "text"
               },
               {
-                "text": "Manifestación en Paktum",
+                "text": "demo de Paktum",
                 "type": "text",
                 "marks": [
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "https://www.paktum.ch",
+                      "href": "https://www.paktum.ch/es/book-a-demo",
                       "uuid": null,
                       "anchor": null,
                       "target": "_blank",
@@ -11391,7 +11261,7 @@
             },
             "content": [
               {
-                "text": "La factura es la última etapa del ciclo de vida de un patrocinio. Todo el proceso se describe en el ",
+                "text": "La factura es la última etapa del ciclo de vida de un patrocinio. Todo el proceso se describe en la ",
                 "type": "text"
               },
               {
@@ -12418,7 +12288,7 @@
             },
             "content": [
               {
-                "text": "En el artículo sobre... se explica en detalle qué significa esto para los clubes. ",
+                "text": "Qué significa esto para los clubes, en detalle: ",
                 "type": "text"
               },
               {
@@ -12651,7 +12521,7 @@
             },
             "content": [
               {
-                "text": "En el caso de las agencias de comercialización, hay un nivel más: emiten facturas para varios clubes o ligas. El artículo sobre ",
+                "text": "En el caso de las agencias de comercialización, hay un nivel más: emiten facturas para varios clubes o ligas. Más información en: ",
                 "type": "text"
               },
               {
@@ -12724,13 +12594,13 @@
                 "type": "text"
               },
               {
-                "text": "Manifestación en Paktum",
+                "text": "demo de Paktum",
                 "type": "text",
                 "marks": [
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "https://www.paktum.ch",
+                      "href": "https://www.paktum.ch/es/book-a-demo",
                       "uuid": null,
                       "anchor": null,
                       "target": "_blank",
@@ -14944,7 +14814,7 @@
             },
             "content": [
               {
-                "text": "Para una agencia con diez clientes, esto significa: diez remitentes, diez números de identificación fiscal y diez datos bancarios, todos ellos en un formato estructurado. El artículo sobre la ",
+                "text": "Para una agencia con diez clientes, esto significa: diez remitentes, diez números de identificación fiscal y diez datos bancarios, todos ellos en un formato estructurado. Más información en: ",
                 "type": "text"
               },
               {
@@ -15175,13 +15045,13 @@
                 "type": "text"
               },
               {
-                "text": "Manifestación en Paktum",
+                "text": "demo de Paktum",
                 "type": "text",
                 "marks": [
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "https://www.paktum.ch",
+                      "href": "https://www.paktum.ch/es/book-a-demo",
                       "uuid": null,
                       "anchor": null,
                       "target": "_blank",
@@ -16274,7 +16144,7 @@
             },
             "content": [
               {
-                "text": "Con Paktum estamos desarrollando un sistema de gestión de patrocinios para clubes, ligas y agencias. En este artículo se presentan los cinco indicadores clave que, según nuestra experiencia, consideramos fundamentales, junto con sus fórmulas, ejemplos de cálculo y errores típicos. El proceso completo se describe en el ",
+                "text": "Con Paktum estamos desarrollando un sistema de gestión de patrocinios para clubes, ligas y agencias. En este artículo se presentan los cinco indicadores clave que, según nuestra experiencia, consideramos fundamentales, junto con sus fórmulas, ejemplos de cálculo y errores típicos. El proceso completo se describe en la ",
                 "type": "text"
               },
               {
@@ -18011,7 +17881,7 @@
                 ]
               },
               {
-                "text": " La gestión más cara no aparece en ninguna hoja de horas: la factura que nunca se emitió. Un club de la 2.ª Bundesliga descubrió, durante el cambio de temporada, 28 500 euros en facturas que nunca se habían emitido en la temporada anterior (datos de clientes de Paktum, temporada 23/24, anonimizados). Más información al respecto en la ",
+                "text": " La gestión más cara no aparece en ninguna hoja de horas: la factura que nunca se emitió. Un club de la 2.ª Bundesliga descubrió, durante el cambio de temporada, 28 500 euros en facturas que nunca se habían emitido en la temporada anterior (datos de clientes de Paktum, temporada 23/24, anonimizados). Más información al respecto en el ",
                 "type": "text"
               },
               {
@@ -19059,7 +18929,7 @@
             },
             "content": [
               {
-                "text": "Si todavía gestionas tus patrocinios con hojas de cálculo, el artículo sobre ",
+                "text": "Si todavía gestionas tus patrocinios con hojas de cálculo, aquí te explicamos el cambio: ",
                 "type": "text"
               },
               {
@@ -19079,7 +18949,7 @@
                 ]
               },
               {
-                "text": " el cambio.",
+                "text": ".",
                 "type": "text"
               }
             ]
@@ -19289,7 +19159,7 @@
             },
             "content": [
               {
-                "text": "vibss recomienda elaborar un dossier digital al final de cada proyecto, que incluya material impreso, datos de visitantes, cobertura mediática, fotografías y resultados de las encuestas a los espectadores (vibss, a 26 de junio de 2025). Las agencias elaboran además este tipo de informes para el club, como la contribución a la ",
+                "text": "vibss recomienda elaborar un dossier digital al final de cada proyecto, que incluya material impreso, datos de visitantes, cobertura mediática, fotografías y resultados de las encuestas a los espectadores (vibss, a 26 de junio de 2025). Las agencias elaboran además este tipo de informes para el club, como explica el artículo ",
                 "type": "text"
               },
               {
@@ -19309,7 +19179,7 @@
                 ]
               },
               {
-                "text": " muestra.",
+                "text": ".",
                 "type": "text"
               }
             ]
@@ -19508,13 +19378,13 @@
                 "type": "text"
               },
               {
-                "text": "Manifestación en Paktum",
+                "text": "demo de Paktum",
                 "type": "text",
                 "marks": [
                   {
                     "type": "link",
                     "attrs": {
-                      "href": "https://www.paktum.ch",
+                      "href": "https://www.paktum.ch/es/book-a-demo",
                       "uuid": null,
                       "anchor": null,
                       "target": "_blank",
@@ -22069,11 +21939,11 @@
             },
             "content": [
               {
-                "text": "Venimos del deporte de equipo. Paktum está en el ",
+                "text": "Venimos del deporte de equipo. Paktum ",
                 "type": "text"
               },
               {
-                "text": "El SSV Ulm 1846 Fútbol se fundó",
+                "text": "nació en el SSV Ulm 1846 Fútbol",
                 "type": "text",
                 "marks": [
                   {
